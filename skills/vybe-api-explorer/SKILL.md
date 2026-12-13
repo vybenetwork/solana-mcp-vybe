@@ -31,7 +31,6 @@ Each tool calls one Vybe endpoint. Pass that tool's arguments directly. Do not p
 | `get-token-top-pnl-traders` | GET `/v4/tokens/{mintAddress}/top-pnl-traders` |
 | `get-token-top-holders` | GET `/v4/tokens/{mintAddress}/top-holders` |
 | `list-transfers` | GET `/v4/transfers` |
-| `get-swap-quote` | GET `/v4/trading/swap-quote` |
 | `get-token-trade-volume-history` | GET `/v4/tokens/{mintAddress}/trade-volume-ts` |
 | `list-trades` | GET `/v4/trades` |
 | `get-empty-accounts-batch` | POST `/v4/wallets/batch/empty-accounts` |
@@ -65,5 +64,4 @@ Each tool calls one Vybe endpoint. Pass that tool's arguments directly. Do not p
 
 - Never put API keys in repo files or chat logs when avoidable; prefer the OAuth MCP session.
 - Do not invent a tool that is not in this list.
-- `get-swap-quote` returns a quote only.
 - Prefer the smallest successful request (low `limit`) before large pulls.

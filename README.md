@@ -1,8 +1,8 @@
 # Solana MCP by Vybe
 
-Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **41 tools**. Each tool calls one Vybe API endpoint and returns data.
+Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **40 tools**. Each tool calls one Vybe API endpoint and returns data.
 
-`get-swap-quote` returns a quote only. `get-x402-access-guide` returns pay-per-call instructions and does not send a payment.
+`get-x402-access-guide` returns pay-per-call instructions and does not send a payment.
 
 This repo is the directory listing, Claude plugin, and MCP registry metadata. The running server is [`vybenetwork/vybe-mcp-oauth-proxy`](https://github.com/vybenetwork/vybe-mcp-oauth-proxy). Its current version is **1.3.2**.
 
@@ -11,7 +11,7 @@ This repo is the directory listing, Claude plugin, and MCP registry metadata. Th
 | Piece | Version | Where |
 | --- | --- | --- |
 | Live MCP server | 1.3.2 | `initialize` on `https://mcp.vybenetwork.xyz/mcp` |
-| Claude plugin | 1.3.1 | `.claude-plugin/plugin.json` |
+| Claude plugin | 1.3.2 | `.claude-plugin/plugin.json` |
 | MCP registry metadata | 1.1.3 | `server.json` |
 
 ## MCP endpoint
@@ -103,7 +103,7 @@ Claude directory links from `.claude-plugin/plugin.json`:
 
 ## Available tools
 
-Published `tools/list` has these 41 tools. Pass each tool's own arguments. Do not pass a URL, path, or HTTP method.
+Published `tools/list` has these 40 tools. Pass each tool's own arguments. Do not pass a URL, path, or HTTP method.
 
 | Tool | Calls |
 | --- | --- |
@@ -127,7 +127,6 @@ Published `tools/list` has these 41 tools. Pass each tool's own arguments. Do no
 | `get-token-top-pnl-traders` | GET `/v4/tokens/{mintAddress}/top-pnl-traders` |
 | `get-token-top-holders` | GET `/v4/tokens/{mintAddress}/top-holders` |
 | `list-transfers` | GET `/v4/transfers` |
-| `get-swap-quote` | GET `/v4/trading/swap-quote` |
 | `get-token-trade-volume-history` | GET `/v4/tokens/{mintAddress}/trade-volume-ts` |
 | `list-trades` | GET `/v4/trades` |
 | `get-empty-accounts-batch` | POST `/v4/wallets/batch/empty-accounts` |

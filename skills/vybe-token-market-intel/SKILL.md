@@ -31,7 +31,6 @@ Call the one token, market, or trade tool that matches the question. Pass `mintA
 | `get-token-top-pnl-traders` | GET `/v4/tokens/{mintAddress}/top-pnl-traders` |
 | `get-token-top-holders` | GET `/v4/tokens/{mintAddress}/top-holders` |
 | `list-transfers` | GET `/v4/transfers` |
-| `get-swap-quote` | GET `/v4/trading/swap-quote` |
 | `get-token-trade-volume-history` | GET `/v4/tokens/{mintAddress}/trade-volume-ts` |
 | `list-trades` | GET `/v4/trades` |
 
@@ -43,18 +42,16 @@ Call the one token, market, or trade tool that matches the question. Pass `mintA
 - Candles → `get-token-candles` or `get-market-candles`
 - Trades or transfers → `list-trades` or `list-transfers`
 - Leaderboard → `list-top-traders`
-- A price quote → `get-swap-quote`. It returns a quote only.
 
 ## Workflow
 
 1. Identify the mint, market, or leaderboard. If only a ticker is given, call `list-tokens` before a mint-specific tool.
 2. Call the matching tool with the required address and a small `limit` when the schema has one.
 3. Present a tight briefing: price, liquidity, or volume when available; holder concentration; recent trades or candles.
-4. Suggest one next tool (holders, another timeframe, or a quote).
+4. Suggest one next tool (holders or another timeframe).
 
 ## Rules
 
 - Prefer mint addresses over ambiguous ticker symbols when both exist.
 - Call out incomplete data instead of inventing figures.
-- A swap request stops at `get-swap-quote`.
 - Auth failures → ask the user to reconnect OAuth on `mcp.vybenetwork.xyz`.
