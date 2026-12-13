@@ -47,5 +47,5 @@ Call the one wallet tool that matches the question. Pass `ownerAddress` (and any
 ## Rules
 
 - Never ask for or handle private keys or seed phrases.
-- Do not build, sign, or broadcast a transaction. These tools return balances, PnL, and history only.
+- These tools return balances, PnL, and history only.
 - If OAuth is required, tell the user to connect the Vybe MCP connector and retry.

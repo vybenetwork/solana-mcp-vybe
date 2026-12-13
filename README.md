@@ -1,6 +1,6 @@
 # Solana MCP by Vybe
 
-Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **41 tools**. Each tool calls one Vybe API endpoint and returns data. None of them build a transaction for the user to sign.
+Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **41 tools**. Each tool calls one Vybe API endpoint and returns data.
 
 `get-swap-quote` returns a quote only. `get-x402-access-guide` returns pay-per-call instructions and does not send a payment.
 
@@ -11,7 +11,7 @@ This repo is the directory listing, Claude plugin, and MCP registry metadata. Th
 | Piece | Version | Where |
 | --- | --- | --- |
 | Live MCP server | 1.3.2 | `initialize` on `https://mcp.vybenetwork.xyz/mcp` |
-| Claude plugin | 1.3.0 | `.claude-plugin/plugin.json` |
+| Claude plugin | 1.3.1 | `.claude-plugin/plugin.json` |
 | MCP registry metadata | 1.1.3 | `server.json` |
 
 ## MCP endpoint
@@ -149,7 +149,7 @@ Published `tools/list` has these 41 tools. Pass each tool's own arguments. Do no
 | `get-wallet-transfer-volume` | GET `/v4/wallets/{ownerAddress}/transfer-volume-usd` |
 | `get-x402-access-guide` | Static x402 pay-per-call guidance. Does not send a payment. |
 
-The five `*-batch` tools POST a list of wallet addresses and only read data. No tool returns a transaction to sign.
+The five `*-batch` tools POST a list of wallet addresses and only read data.
 
 ## GitHub repository name
 

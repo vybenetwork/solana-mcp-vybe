@@ -43,7 +43,7 @@ Call the one token, market, or trade tool that matches the question. Pass `mintA
 - Candles → `get-token-candles` or `get-market-candles`
 - Trades or transfers → `list-trades` or `list-transfers`
 - Leaderboard → `list-top-traders`
-- A price quote → `get-swap-quote`. It returns a quote only, not a transaction.
+- A price quote → `get-swap-quote`. It returns a quote only.
 
 ## Workflow
 
@@ -56,5 +56,5 @@ Call the one token, market, or trade tool that matches the question. Pass `mintA
 
 - Prefer mint addresses over ambiguous ticker symbols when both exist.
 - Call out incomplete data instead of inventing figures.
-- Do not build or return a transaction. A swap request stops at `get-swap-quote`.
+- A swap request stops at `get-swap-quote`.
 - Auth failures → ask the user to reconnect OAuth on `mcp.vybenetwork.xyz`.
