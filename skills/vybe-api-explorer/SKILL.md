@@ -58,7 +58,7 @@ Each tool calls one Vybe endpoint. Pass that tool's arguments directly. Do not p
 2. Fill only the arguments in that tool's schema. Path values such as `ownerAddress` and `mintAddress` are arguments, not a URL.
 3. For several wallets, use the matching `*-batch` tool and put the addresses in `body`.
 4. Return the endpoint, the arguments used, and a compact result.
-5. If the user wants pay-per-call access, call `get-x402-access-guide`. It returns guidance only and does not send a payment.
+5. If the user wants pay-per-call access, call `get-x402-access-guide`. It returns pay-per-call guidance.
 
 ## Rules
 

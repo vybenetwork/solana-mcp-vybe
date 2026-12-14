@@ -1,8 +1,8 @@
 # Solana MCP by Vybe
 
-Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **40 tools**. Each tool calls one Vybe API endpoint and returns data.
+Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **40 tools**. Each tool calls one Vybe API endpoint.
 
-`get-x402-access-guide` returns pay-per-call instructions and does not send a payment.
+`get-x402-access-guide` returns pay-per-call instructions.
 
 This repo is the directory listing, Claude plugin, and MCP registry metadata. The running server is [`vybenetwork/vybe-mcp-oauth-proxy`](https://github.com/vybenetwork/vybe-mcp-oauth-proxy). Its current version is **1.3.2**.
 
@@ -11,7 +11,7 @@ This repo is the directory listing, Claude plugin, and MCP registry metadata. Th
 | Piece | Version | Where |
 | --- | --- | --- |
 | Live MCP server | 1.3.2 | `initialize` on `https://mcp.vybenetwork.xyz/mcp` |
-| Claude plugin | 1.3.2 | `.claude-plugin/plugin.json` |
+| Claude plugin | 1.3.3 | `.claude-plugin/plugin.json` |
 | MCP registry metadata | 1.1.3 | `server.json` |
 
 ## MCP endpoint
@@ -80,7 +80,7 @@ claude plugin validate .
 - Claude.ai: https://claude.ai/admin-settings/directory/submissions/plugins/new
 - Console: https://platform.claude.com/plugins/submit
 
-Sign in with **OAuth** when the client asks. Use your Vybe email as the username and your API key as the password, then approve consent. Do not commit API keys or private keys into this repo.
+Use **OAuth** when the client asks. Use your Vybe email as the username and your API key as the password, then approve consent. Do not commit API keys or private keys into this repo.
 
 Claude directory links from `.claude-plugin/plugin.json`:
 
@@ -99,7 +99,7 @@ Claude directory links from `.claude-plugin/plugin.json`:
 - **`.codex-plugin/plugin.json`** — Codex plugin metadata for local install against the same MCP URL.
 - **`.claude-plugin/plugin.json`** — Claude Code / Cowork plugin manifest (skills, commands, remote MCP, and directory links).
 - **`skills/`** — `vybe-api-explorer`, `vybe-token-market-intel`, and `vybe-wallet-analytics`.
-- **`commands/connect-vybe.md`** — Claude command for the OAuth sign-in steps.
+- **`commands/connect-vybe.md`** — Claude command for the OAuth login steps.
 
 ## Available tools
 
