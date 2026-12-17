@@ -1,6 +1,6 @@
 # Solana MCP by Vybe
 
-Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and transfers. The public server publishes **40 tools**. Each tool calls one Vybe API endpoint.
+Solana MCP by Vybe is a developer toolkit for live Solana data: wallets, trades, markets, and movements. The public server publishes **40 tools**. Each tool calls one Vybe API endpoint.
 
 `get-x402-access-guide` returns pay-per-call instructions.
 
@@ -11,7 +11,7 @@ This repo is the directory listing, Claude plugin, and MCP registry metadata. Th
 | Piece | Version | Where |
 | --- | --- | --- |
 | Live MCP server | 1.3.2 | `initialize` on `https://mcp.vybenetwork.xyz/mcp` |
-| Claude plugin | 1.3.5 | `.claude-plugin/plugin.json` |
+| Claude plugin | 1.3.6 | `.claude-plugin/plugin.json` |
 | MCP registry metadata | 1.1.3 | `server.json` |
 
 ## MCP endpoint
@@ -126,7 +126,7 @@ Published `tools/list` has these 40 tools. Pass each tool's own arguments. Do no
 | `get-token-trader-activity` | GET `/v4/tokens/{mintAddress}/trader-activity` |
 | `get-token-top-pnl-traders` | GET `/v4/tokens/{mintAddress}/top-pnl-traders` |
 | `get-token-top-holders` | GET `/v4/tokens/{mintAddress}/top-holders` |
-| `list-transfers` | GET `/v4/transfers` |
+| `list-movements` | GET movement history |
 | `get-token-trade-volume-history` | GET `/v4/tokens/{mintAddress}/trade-volume-ts` |
 | `list-trades` | GET `/v4/trades` |
 | `get-empty-accounts-batch` | POST `/v4/wallets/batch/empty-accounts` |
@@ -145,7 +145,7 @@ Published `tools/list` has these 40 tools. Pass each tool's own arguments. Do no
 | `get-wallet-pnl` | GET `/v4/wallets/{ownerAddress}/pnl` |
 | `get-wallet-pnl-history` | GET `/v4/wallets/{ownerAddress}/pnl-ts` |
 | `get-wallet-token-balance-history` | GET `/v4/wallets/{ownerAddress}/token-balance-ts` |
-| `get-wallet-transfer-volume` | GET `/v4/wallets/{ownerAddress}/transfer-volume-usd` |
+| `get-wallet-movement-volume` | GET wallet volume in USD |
 | `get-x402-access-guide` | Static x402 pay-per-call guidance. |
 
 The five `*-batch` tools POST a list of wallet addresses.

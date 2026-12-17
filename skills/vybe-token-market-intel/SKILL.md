@@ -30,7 +30,7 @@ Call the one token, market, or trade tool that matches the question. Pass `mintA
 | `get-token-trader-activity` | GET `/v4/tokens/{mintAddress}/trader-activity` |
 | `get-token-top-pnl-traders` | GET `/v4/tokens/{mintAddress}/top-pnl-traders` |
 | `get-token-top-holders` | GET `/v4/tokens/{mintAddress}/top-holders` |
-| `list-transfers` | GET `/v4/transfers` |
+| `list-movements` | GET movement history |
 | `get-token-trade-volume-history` | GET `/v4/tokens/{mintAddress}/trade-volume-ts` |
 | `list-trades` | GET `/v4/trades` |
 
@@ -40,7 +40,7 @@ Call the one token, market, or trade tool that matches the question. Pass `mintA
 - Holders → `get-token-top-holders` or `get-token-holder-count-history`
 - Liquidity → `get-token-liquidity`
 - Candles → `get-token-candles` or `get-market-candles`
-- Trades or transfers → `list-trades` or `list-transfers`
+- Trades or movements → `list-trades` or `list-movements`
 - Leaderboard → `list-top-traders`
 
 ## Workflow

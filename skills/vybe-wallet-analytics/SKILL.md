@@ -1,6 +1,6 @@
 ---
 name: vybe-wallet-analytics
-description: Analyze Solana wallets with Vybe — balances, holdings, PnL, transfers, and counterparties. Use when the user asks about a wallet address, portfolio, realized/unrealized PnL, token accounts, or transfer history on Solana.
+description: Analyze Solana wallets with Vybe — balances, holdings, PnL, movements, and counterparties. Use when the user asks about a wallet address, portfolio, realized/unrealized PnL, token accounts, or movement history on Solana.
 ---
 
 # Vybe wallet analytics
@@ -27,7 +27,7 @@ Call the one wallet tool that matches the question. Pass `ownerAddress` (and any
 | `get-wallet-pnl` | GET `/v4/wallets/{ownerAddress}/pnl` |
 | `get-wallet-pnl-history` | GET `/v4/wallets/{ownerAddress}/pnl-ts` |
 | `get-wallet-token-balance-history` | GET `/v4/wallets/{ownerAddress}/token-balance-ts` |
-| `get-wallet-transfer-volume` | GET `/v4/wallets/{ownerAddress}/transfer-volume-usd` |
+| `get-wallet-movement-volume` | GET wallet volume in USD |
 
 ## When to use
 
@@ -42,7 +42,7 @@ Call the one wallet tool that matches the question. Pass `ownerAddress` (and any
 1. Confirm you have a Solana wallet address (base58 pubkey). If missing, ask for it.
 2. Call the matching tool with `ownerAddress` and a small `limit` when the schema has one.
 3. Summarize results: top holdings, USD values when present, PnL figures, notable counterparties. Name the tool used.
-4. Offer one follow-up (deeper PnL window, specific mint, or transfer volume).
+4. Offer one follow-up (deeper PnL window, specific mint, or movement volume).
 
 ## Rules
 
