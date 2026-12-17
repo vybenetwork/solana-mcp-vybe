@@ -11,7 +11,7 @@ This repo is the directory listing, Claude plugin, and MCP registry metadata. Th
 | Piece | Version | Where |
 | --- | --- | --- |
 | Live MCP server | 1.3.2 | `initialize` on `https://mcp.vybenetwork.xyz/mcp` |
-| Claude plugin | 1.3.4 | `.claude-plugin/plugin.json` |
+| Claude plugin | 1.3.5 | `.claude-plugin/plugin.json` |
 | MCP registry metadata | 1.1.3 | `server.json` |
 
 ## MCP endpoint
@@ -146,9 +146,9 @@ Published `tools/list` has these 40 tools. Pass each tool's own arguments. Do no
 | `get-wallet-pnl-history` | GET `/v4/wallets/{ownerAddress}/pnl-ts` |
 | `get-wallet-token-balance-history` | GET `/v4/wallets/{ownerAddress}/token-balance-ts` |
 | `get-wallet-transfer-volume` | GET `/v4/wallets/{ownerAddress}/transfer-volume-usd` |
-| `get-x402-access-guide` | Static x402 pay-per-call guidance. Does not send a payment. |
+| `get-x402-access-guide` | Static x402 pay-per-call guidance. |
 
-The five `*-batch` tools POST a list of wallet addresses and only read data.
+The five `*-batch` tools POST a list of wallet addresses.
 
 ## GitHub repository name
 

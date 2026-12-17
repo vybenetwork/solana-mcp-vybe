@@ -50,7 +50,7 @@ Each tool calls one Vybe endpoint. Pass that tool's arguments directly. Do not p
 | `get-wallet-pnl-history` | GET `/v4/wallets/{ownerAddress}/pnl-ts` |
 | `get-wallet-token-balance-history` | GET `/v4/wallets/{ownerAddress}/token-balance-ts` |
 | `get-wallet-transfer-volume` | GET `/v4/wallets/{ownerAddress}/transfer-volume-usd` |
-| `get-x402-access-guide` | Static x402 pay-per-call guidance. Does not send a payment. |
+| `get-x402-access-guide` | Static x402 pay-per-call guidance. |
 
 ## Workflow
 
