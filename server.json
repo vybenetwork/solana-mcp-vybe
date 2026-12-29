@@ -3,7 +3,7 @@
   "name": "io.github.vybenetwork/solana-mcp-vybe",
   "title": "Solana MCP by Vybe",
   "description": "Solana MCP developer toolkit: wallets, trades, markets, PnL, movements, onchain, and API tools.",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "websiteUrl": "https://docs.vybenetwork.com/docs/mcp",
   "repository": {
     "url": "https://github.com/vybenetwork/solana-mcp-vybe",
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.vybenetwork.xyz"
+      "url": "https://mcp.vybenetwork.xyz/mcp"
     }
   ]
 }

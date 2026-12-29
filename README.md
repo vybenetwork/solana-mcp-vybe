@@ -12,7 +12,7 @@ This repo is the directory listing, Claude plugin, and MCP registry metadata. Th
 | --- | --- | --- |
 | Live MCP server | 1.3.2 | `initialize` on `https://mcp.vybenetwork.xyz/mcp` |
 | Claude plugin | 1.3.6 | `.claude-plugin/plugin.json` |
-| MCP registry metadata | 1.1.3 | `server.json` |
+| MCP registry metadata | 1.1.4 | `server.json` |
 
 ## MCP endpoint
 
@@ -22,13 +22,7 @@ Use the streamable HTTP endpoint:
 https://mcp.vybenetwork.xyz/mcp
 ```
 
-Registry metadata (`server.json`) publishes the remote as:
-
-```text
-https://mcp.vybenetwork.xyz
-```
-
-Clients that require an explicit MCP path (ChatGPT Developer Mode, Codex, Cursor HTTP) should use **`https://mcp.vybenetwork.xyz/mcp`**.
+Registry metadata (`server.json`) publishes the same remote, including the `/mcp` path, so clients that install from the MCP Registry connect to the MCP endpoint directly. The bare host `https://mcp.vybenetwork.xyz` serves an info document, not the MCP endpoint, so always use **`https://mcp.vybenetwork.xyz/mcp`** (ChatGPT Developer Mode, Codex, Cursor HTTP included).
 
 The public guide at [docs.vybenetwork.com/docs/mcp](https://docs.vybenetwork.com/docs/mcp) still describes the old tools `list-endpoints`, `search-endpoints`, `get-endpoint`, and `execute-request`. Those names are not in the published tool list.
 
@@ -94,7 +88,7 @@ Claude directory links from `.claude-plugin/plugin.json`:
 
 ## What this repository holds
 
-- **`server.json`** — metadata published to the [official MCP Registry](https://registry.modelcontextprotocol.io) (GitHub Actions). Remote URL: `https://mcp.vybenetwork.xyz`.
+- **`server.json`** — metadata published to the [official MCP Registry](https://registry.modelcontextprotocol.io) (GitHub Actions). Remote URL: `https://mcp.vybenetwork.xyz/mcp`.
 - **`.mcp.json`** — MCP server URL for the Claude and Codex plugins. Native HTTP to `https://mcp.vybenetwork.xyz/mcp`. No secrets.
 - **`.codex-plugin/plugin.json`** — Codex plugin metadata for local install against the same MCP URL.
 - **`.claude-plugin/plugin.json`** — Claude Code / Cowork plugin manifest (skills, commands, remote MCP, and directory links).
@@ -164,7 +158,7 @@ The five `*-batch` tools POST a list of wallet addresses.
    git push origin vX.Y.Z
    ```
 
-   `server.json` is currently **1.1.3**. The next registry tag should be newer than that. A tag push rewrites `server.json` `version` from the tag during the workflow.
+   `server.json` is currently **1.1.4**. The next registry tag should be newer than that. A tag push rewrites `server.json` `version` from the tag during the workflow.
 
    Or run **Actions → Publish to MCP Registry → Run workflow** (uses the version already in `server.json`).
 
